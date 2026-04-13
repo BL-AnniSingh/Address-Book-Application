@@ -1,11 +1,13 @@
-class AddressBook {
-  private contacts: Contact[] = [];
+import { Contact } from "./Contact.js";
 
-  addContact(contact: Contact): void {
-    this.contacts.push(contact);
-  }
+export class AddressBook {
+    private contacts: Contact[] = [];
 
-  getContacts(): Contact[] {
-    return this.contacts;
-  }
+    addContact(contact: Contact): void {
+        this.contacts.push(contact);
+    }
+
+    getContacts(): Contact[] {
+        return this.contacts;
+    }
 }
